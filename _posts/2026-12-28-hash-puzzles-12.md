@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Hash Puzzles 12(idkCTF)"
+title: "Hash Puzzles 12"
 type: writeup 
 categories: [crypto]
 permalink: /writeups/:categories/:title/
