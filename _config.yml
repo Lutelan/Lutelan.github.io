@@ -1,9 +1,5 @@
 title: Lutelan
-description: "Cool stuff I do across various disciplines"
-
-remote_theme: pages-themes/hacker@v0.2.0
-
-plugins:
-  - jekyll-remote-theme
+description: "Notes, projects, and CTF writeups by Lutelan."
+url: "https://lutelan.github.io"
 
 permalink: /:year/:month/:day/:title/

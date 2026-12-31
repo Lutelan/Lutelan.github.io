@@ -1,7 +1,9 @@
 ---
 layout: default
 title: "Challenge: Just Read it"
-date: 2026-12-09
+type: blog
+permalink: /blogs/:title/
+date: 2026-12-29
 description: You might have to just read it 
 ---
 

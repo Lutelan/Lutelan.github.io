@@ -1,6 +1,8 @@
 ---
 layout: default
-title: "Botting my College Fests Wordle Game"
+title: "Botting my College Fest's Wordle Game"
+type: blog
+permalink: /blogs/:title/
 date: 2026-11-04
 description: "Creating the perfect wordle bot to win it all"
 ---

@@ -1,8 +1,12 @@
 ---
 layout: default
-title: "Hash Puzzles 12 Writeup(idkCTF)"
+title: "Hash Puzzles 12(idkCTF)"
+type: writeup 
+categories: [crypto]
+permalink: /writeups/:categories/:title/
 date: 2026-12-28
-description: "Writeup for the Hash Puzzles 12 Challenge at idkCTF-2026"
+description: "Wagner's Algorithm"
+event: "idkCTF 2026"
 ---
 <script>
 window.MathJax = {
