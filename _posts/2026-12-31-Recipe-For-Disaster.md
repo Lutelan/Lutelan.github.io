@@ -1,5 +1,5 @@
 ---
-layout: Default
+layout: default
 title: "Recipe For Disaster"
 type: writeup
 categories: [pwn]
