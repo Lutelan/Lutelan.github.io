@@ -1,5 +1,5 @@
 ---
-layout: Default
+layout: default
 title: "No Free Lunch"
 type: writeup
 categories: [pwn]
