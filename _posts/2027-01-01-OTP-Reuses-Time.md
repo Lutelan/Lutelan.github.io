@@ -43,7 +43,7 @@ The cipher texts in `messages.enc` are as follows
 
 One can observe that the number of bytes match up from the POST requests to `/api/chat/*` and in the encrypted messages file, as seen from the challenge the one time pad seems to be derived from the time somehow, a valid guess would be time of startup, there is also a `ntp_drift.csv` which shows the time of the program drifting off by some milliseconds, however if it is only that much bruteforcing a valid enough range should give the answer instead of analysing the drifts to get the exact time. 
 
-Lets take the start time as `2026-04-12T07:33:17.400Z` which is `1775979197400` in Unix time, adding the boot_delta_ms, we get `1775979197535`.  Using the following python code to run a 10 hour sweep ahead and behind this using the seed generation to be from random.Random in python
+Lets take the start time as `2026-04-12T07:33:17.400Z` which is `1775979197400` in Unix time, adding the boot_delta_ms, we get `1775979197535`.  Using the following python code to run a 10 minute sweep ahead and behind this using the seed generation to be from random.Random in python
 ```
 import random
 from concurrent.futures import ThreadPoolExecutor
