@@ -6,7 +6,7 @@ categories: [crypto]
 permalink: /writeups/:categories/:title/
 date: 2026-12-31
 description: "POW solver"
-event: "CSAW Quals 2026"
+event: "GPN CTF 2026"
 ---
 
 ##### Challenge Description

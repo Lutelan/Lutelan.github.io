@@ -6,7 +6,7 @@ categories: [pwn]
 permalink: /writeups/:categories/:title/
 date: 2026-12-31
 description: "sandbox escape"
-event: "CSAW Quals 2026"
+event: "GPN CTF 2026"
 ---
 
 ##### Challenge Description

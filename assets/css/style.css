@@ -72,7 +72,11 @@ h1 { margin: 10px 0 18px; font-size: clamp(3.5rem, 11vw, 7.4rem); line-height: .
 .blog-date { position: absolute; top: 31px; right: 0; color: #92999a; font-size: .82rem; white-space: nowrap; }
 .blog-empty { margin-top: 42px; color: var(--muted) !important; }
 .writeups-board { width: 100%; padding-top: 14px; }
+.writeup-filter-switch { display: inline-flex; gap: 3px; margin-bottom: 16px; padding: 3px; border: 1px solid var(--line); background: rgba(0, 0, 0, .12); }
+.filter-mode-button { padding: 7px 13px; border: 0; background: transparent; color: var(--muted); font: inherit; font-size: .8rem; cursor: pointer; }
+.filter-mode-button:hover, .filter-mode-button.is-active { background: rgba(235, 236, 238, .09); color: var(--mist); }
 .category-tabs { display: flex; gap: 28px; overflow-x: auto; border-bottom: 1px solid var(--line); scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+.category-tabs[hidden] { display: none; }
 .category-tab { position: relative; display: inline-flex; flex: 0 0 auto; align-items: baseline; gap: 7px; padding: 0 0 13px; border: 0; background: none; color: var(--muted); font: inherit; font-size: .95rem; white-space: nowrap; cursor: pointer; }
 .category-tab span { color: #7f8889; font-size: .8rem; }
 .category-tab:hover, .category-tab.is-active { color: var(--mist); }
@@ -105,6 +109,7 @@ h1 { margin: 10px 0 18px; font-size: clamp(3.5rem, 11vw, 7.4rem); line-height: .
   .blog-entry h2 { margin: 0 0 7px; }
   .blog-date { position: static; display: block; margin-bottom: 7px; }
   .writeups-board { padding-top: 4px; }
+  .writeup-filter-switch { margin-bottom: 12px; }
   .category-tabs { gap: 22px; }
   .category-tab { font-size: .88rem; }
   .site-footer { font-size: .72rem; }
